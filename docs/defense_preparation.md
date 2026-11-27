@@ -11,18 +11,18 @@
 
 ### Slide 1 — Who I Am (1 min)
 **Talking points:**
-- "I am Shahul SHAIK. 15 years across IT Audit, SAP GRC, and ERP controls — CISA-certified, pursuing the AAIA™ Advanced in AI Audit credential."
+- "I am Shahul SHAIK. 15 years across IT Audit, SAP GRC, and ERP controls — certified CISA (ISACA, 2025) and AAIA™ Advanced in AI Audit (ISACA, 2026)."
 - "This portfolio represents a deliberate extension of that career: I wanted to understand AI systems deeply enough to audit them, govern them, and design controls around them."
 - "So rather than pivoting away from audit, I was building deeper technical credibility for it."
 
-**Visual:** Name · CISA · AAIA™ in progress · RNCP Level 7
+**Visual:** Name · CISA (ISACA, 2025) · AAIA™ Advanced in AI Audit (ISACA, 2026) · Master's-level qualification (RNCP Level 7) in Data Science & Machine Learning, OpenClassrooms, 2026
 
 ---
 
 ### Slide 2 — My Portfolio: 3 Layers (1.5 min)
 **Talking points:**
 - "My portfolio has three layers. The foundation is 15 years of professional experience in audit and GRC."
-- "On top of that: a Master-level qualification in AI/ML with 12 production projects — not notebooks, but deployed systems with APIs, tests, and audit trails."
+- "On top of that: a Master's-level qualification (RNCP Level 7) in Data Science & Machine Learning, OpenClassrooms, 2026, with 9 end-to-end projects — not notebooks, but deployable systems with APIs, tests, and audit trails."
 - "The bridge between the two: my capstone project, the Access Management Platform — which applies data science to exactly the access review workflows I audited at Alstom."
 
 **Visual:** Three concentric rings — Career · AI/ML Projects · Capstone Bridge
@@ -102,7 +102,6 @@
 **Talking points:**
 - "My target: Senior AI Governance, AI Audit, or IT Audit roles with significant AI dimension — primarily in Switzerland."
 - "The combination of CISA, AAIA™, and this technical qualification is designed for one specific thing: being the person who can both evaluate an organisation's AI risk governance framework AND understand technically whether the controls are effective."
-- "Available July 2026."
 
 ---
 
@@ -138,7 +137,7 @@ A: "I came in thinking data science was primarily about model selection and metr
 A: "Because the AI risk assessments I will be asked to do in the next 5 years require me to evaluate whether a model is fit for purpose — not just whether the governance process around it is documented. Without this qualification, I can audit the governance framework but I cannot evaluate the model itself. With it, I can do both. The EU AI Act is pushing organisations to have that capability internally. I want to be the person who provides it."
 
 **Q: What are your professional objectives?**
-A: "Senior AI Governance or AI Audit roles, ideally in Switzerland — financial sector, international organisations, or technology. I want to help organisations build AI governance that actually works: not compliance theatre, but systems where the controls match the technical reality of the AI being governed. The combination of CISA, the AAIA™ credential, and 12 ML projects is designed specifically for that."
+A: "Senior AI Governance or AI Audit roles, ideally in Switzerland — financial sector, international organisations, or technology. I want to help organisations build AI governance that actually works: not compliance theatre, but systems where the controls match the technical reality of the AI being governed. The combination of CISA, the AAIA™ credential, and 9 ML projects is designed specifically for that."
 
 ---
 
